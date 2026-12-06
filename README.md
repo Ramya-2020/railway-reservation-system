@@ -76,6 +76,7 @@ This project demonstrates the following C programming concepts:
 ## 5. Functions Used
 
 | Function | Purpose |
+|---|---|
 | `initTrains()` | Initializes default train records |
 | `viewTrains()` | Displays available trains |
 | `viewSeatMatrix()` | Displays the coach seat matrix |
@@ -91,6 +92,7 @@ This project demonstrates the following C programming concepts:
 The project uses binary files for data storage.
 
 | File Name | Description |
+|---|---|
 | `TRAINS.DAT` | Stores train details and available seats |
 | `TICKETS.DAT` | Stores passenger ticket details |
 | `BACKUP.DAT` | Stores a backup copy of ticket records |
